@@ -9,7 +9,7 @@ source $HOME/.zprofile;
 brew install --adopt git gh wget ccat httpie eza direnv pnpm meetingbar oven-sh/bun/bun tree redis fzf nano watch derailed/k9s/k9s kubectx;
 
 # Casks
-brew install --adopt --cask betterzip docker imageoptim slack telegram cloudflare-warp google-chrome iterm2 spotify textmate discord google-cloud-sdk rectangle tableplus visual-studio-code chatgpt claude-code;
+brew install --adopt --cask betterzip docker imageoptim slack telegram cloudflare-warp google-chrome iterm2 spotify textmate discord google-cloud-sdk rectangle tableplus visual-studio-code chatgpt claude-code unnaturalscrollwheels;
 
 # Oh My Zsh
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)" "" --unattended;
